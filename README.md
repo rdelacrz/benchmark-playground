@@ -15,6 +15,7 @@ Benchmarking infrastructure has been set up using the following languages so far
 * [Haskell](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/haskell)
 * [Java](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/java)
 * [NodeJs](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/nodejs)
+* [Odin](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/odin)
 * [Python](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/python)
 * [Ruby](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/ruby)
 * [Rust](https://github.com/rdelacrz/benchmark-playground/tree/main/languages/rust)
@@ -28,19 +29,20 @@ To refresh the benchmark tables, install the toolchains and dependencies listed 
 python3 readme_generator.py
 ```
 
-### QuickSort (12 implementions)
+### QuickSort (13 implementions)
 Language | Benchmark Time (1000 executions)
 -- | -:
-c | 15.872984 ms
-c# | 320.683900 ms
-c++ | 14.668205 ms
-crystal | 33.641780 ms
-go | 46.258375 ms
-haskell | 277.842365 ms
-java | 29.296499 ms
-nodejs | 66.579565 ms
-python | 322.992086 ms
-ruby | 802.724392 ms
-rust | 18.231011 ms
-zig | 11.704501 ms
+c | 15.490588 ms
+c# | 320.780100 ms
+c++ | 14.453676 ms
+crystal | 33.310578 ms
+go | 45.214625 ms
+haskell | 273.043462 ms
+java | 39.238659 ms
+nodejs | 65.015409 ms
+odin | 28.522941 ms
+python | 320.398092 ms
+ruby | 800.822013 ms
+rust | 18.272395 ms
+zig | 12.035957 ms
 
